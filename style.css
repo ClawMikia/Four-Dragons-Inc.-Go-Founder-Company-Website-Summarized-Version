@@ -411,6 +411,7 @@ html[data-nav="right"] .nav-links a{flex-direction:row-reverse; text-align:right
   background:linear-gradient(120deg, var(--dragon-blue-soft), var(--dragon-red-soft));
   border:1px solid var(--border); border-radius:var(--radius-l); padding:2rem;
 }
+.mindset + .mindset{margin-top:1.25rem;}
 .mindset-quote{font-family:var(--font-display); font-size:1.3rem; margin:0 0 .6rem;}
 .mindset p:last-child{color:var(--text-muted); margin:0;}
 

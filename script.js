@@ -733,6 +733,8 @@
     if (hash && !document.getElementById(hash)) return;
     const name = Object.keys(PAGES).find(p => PAGES[p].includes(hash)) || 'hero';
     pageSections.forEach(s => { s.hidden = !PAGES[name].includes(s.id); });
+    // every page alternates backgrounds, starting with the shaded one
+    PAGES[name].forEach((id, i) => document.getElementById(id).classList.toggle('alt', i % 2 === 0));
     pageLinks.forEach(a => {
       const on = a.getAttribute('href') === '#' + name;
       a.classList.toggle('active', on);
