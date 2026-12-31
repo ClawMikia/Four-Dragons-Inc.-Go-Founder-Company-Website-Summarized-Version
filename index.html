@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-nav="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four Dragons Inc. Go (演劇) — Dragon-Gaming Entertainment</title>
+<meta name="description" content="Four Dragons Inc. Go — a dragon-gaming entertainment empire building games, anime, film, music and books on a foundation of Atatakasa (温かさ), warmth, and creator-first culture.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/company_logo.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/company_logo.png">
+<link rel="apple-touch-icon" href="assets/company_logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Skip link ===== -->
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ===== Mobile top bar ===== -->
+<header class="mobile-bar">
+  <button class="icon-btn" id="drawerToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+    <span class="burger"><span></span><span></span><span></span></span>
+  </button>
+  <a href="#hero" class="mobile-brand">
+    <img src="assets/app_icon.png" alt="" class="mobile-brand-icon">
+    <span>FOUR DRAGONS</span>
+  </a>
+  <button class="icon-btn" id="themeToggleMobile" aria-label="Toggle light and dark theme">
+    <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+  </button>
+</header>
+
+<div class="scrim" id="scrim"></div>
+
+<!-- ===== Main navigation ===== -->
+<nav class="site-nav" id="siteNav" aria-label="Primary">
+  <div class="nav-head">
+    <a href="#hero" class="brand">
+      <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem" class="brand-icon">
+      <span class="brand-text">
+        <strong>FOUR&nbsp;DRAGONS</strong>
+        <em>演劇</em>
+      </span>
+    </a>
+    <button class="icon-btn nav-close" id="navClose" aria-label="Close navigation">✕</button>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#hero"><span class="n">00</span><span data-i18n-key="navHome"></span></a></li>
+    <li><a href="#creations"><span class="n">01</span><span data-i18n-key="navCreations"></span></a></li>
+    <li><a href="#founder"><span class="n">02</span><span data-i18n-key="navFounder"></span></a></li>
+    <li><a href="#culture"><span class="n">03</span><span data-i18n-key="navCulture"></span></a></li>
+    <li><a href="#family"><span class="n">04</span><span data-i18n-key="navFamily"></span></a></li>
+   </ul>
+
+  <div class="nav-foot">
+    <div class="settings-block">
+      <span class="settings-label" data-i18n-key="themeLabel"></span>
+      <div class="segmented" role="radiogroup" aria-label="Theme">
+        <button type="button" data-theme-choice="dark" class="seg-btn" role="radio" aria-checked="true" data-i18n-key="themeDark"></button>
+        <button type="button" data-theme-choice="light" class="seg-btn" role="radio" aria-checked="false" data-i18n-key="themeLight"></button>
+      </div>
+    </div>
+    <div class="settings-block">
+      <span class="settings-label" data-i18n-key="navLabel"></span>
+      <div class="segmented" role="radiogroup" aria-label="Navigation position">
+        <button type="button" data-nav-choice="top" class="seg-btn" role="radio" aria-checked="true" data-i18n-key="navTop"></button>
+        <button type="button" data-nav-choice="left" class="seg-btn" role="radio" aria-checked="false" data-i18n-key="navLeft"></button>
+        <button type="button" data-nav-choice="right" class="seg-btn" role="radio" aria-checked="false" data-i18n-key="navRight"></button>
+      </div>
+    </div>
+    <div class="settings-block">
+      <span class="settings-label" data-i18n-key="langLabel"></span>
+      <button class="lang-switch" id="langSwitch" type="button" role="switch" aria-checked="false" aria-label="Switch language">
+        <span class="lang-switch-track">
+          <span class="lang-switch-thumb"></span>
+        </span>
+        <span class="lang-switch-copy">
+          <span class="lang-switch-option active" data-lang="en">EN</span>
+          <span class="lang-switch-option" data-lang="ja">日本語</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem — dual dragon heads circling a blue and red numeral four" class="hero-emblem">
+      <p class="eyebrow" data-i18n-key="heroEyebrow"></p>
+      <h1 data-i18n-key="heroTitle"></h1>
+      <p class="hero-sub" data-i18n-key="heroSub"></p>
+      <p class="hero-founder" data-i18n-key="heroFounder"></p>
+      <div class="hero-actions">
+        <a href="#creations" class="btn btn-primary" data-i18n-key="heroPrimary"></a>
+        <a href="#founder" class="btn btn-ghost" data-i18n-key="heroSecondary"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR CREATIONS ===== -->
+  <section class="section" id="creations">
+    <p class="vol" data-i18n-key="creationsVol"></p>
+    <h2 data-i18n-key="creationsTitle"></h2>
+    <p class="section-lede" data-i18n-key="creationsLead"></p>
+
+    <ul class="product-list">
+      <li><span class="name">2D Video Games</span></li>
+      <li><span class="name">3D Video Games</span></li>
+      <li><span class="name">Cartoons</span></li>
+      <li><span class="name">Anime</span></li>
+      <li><span class="name">Educational Shows</span></li>
+      <li><span class="name">Art Shows</span></li>
+      <li><span class="name">Music Shows</span></li>
+      <li><span class="name">Dance Shows</span></li>
+      <li><span class="name">Theater &amp; Stage Plays</span></li>
+      <li><span class="name">Painting &amp; Drawing Shows</span></li>
+      <li><span class="name">Sculpture Shows</span></li>
+      <li><span class="name">Classical Music Shows</span></li>
+      <li><span class="name">Jazz Music Shows</span></li>
+      <li><span class="name">Folk Music Shows</span></li>
+      <li><span class="name">Orchestra &amp; Symphony Shows</span></li>
+      <li><span class="name">Choir &amp; Vocal Shows</span></li>
+      <li><span class="name">Music Education Shows</span></li>
+      <li><span class="name">Art History Shows</span></li>
+      <li><span class="name">Craft &amp; DIY Shows</span></li>
+      <li><span class="name">Science &amp; Nature Docs</span></li>
+      <li><span class="name">Family Game Shows</span></li>
+      <li><span class="name">Animated Shorts</span></li>
+      <li><span class="name">Language Learning Shows</span></li>
+    </ul>
+
+    <p class="section-lede" style="margin-top:2rem;"><strong>Audience:</strong> All creations are designed exclusively for minors — children through teenagers. Content is delivered through television and television-connected platforms only. The use of personal gadgets, mobile devices, or handheld screens by minors is not permitted for Four Dragons content. Every creation is crafted to be age-appropriate, safe, and enriching for young audiences.</p>
+  </section>
+
+  <!-- ===== CONTENT STANDARDS ===== -->
+  <section class="section alt" id="standards">
+    <p class="vol" data-i18n-key="standardsVol"></p>
+    <h2 data-i18n-key="standardsTitle"></h2>
+    <p class="section-lede" data-i18n-key="standardsLead"></p>
+
+    <ul class="limitations-list">
+      <li data-i18n-key="standard1"></li>
+      <li data-i18n-key="standard2"></li>
+      <li data-i18n-key="standard3"></li>
+      <li data-i18n-key="standard4"></li>
+      <li data-i18n-key="standard5"></li>
+      <li data-i18n-key="standard6"></li>
+      <li data-i18n-key="standard7"></li>
+      <li data-i18n-key="standard8"></li>
+      <li data-i18n-key="standard10"></li>
+    </ul>
+
+    <p class="section-lede" data-i18n-key="standardsLead2"></p>
+
+    <ul class="standards-list">
+      <li data-i18n-key="standardsList1"></li>
+      <li data-i18n-key="standardsList2"></li>
+      <li data-i18n-key="standardsList3"></li>
+      <li data-i18n-key="standardsList4"></li>
+      <li data-i18n-key="standardsList5"></li>
+    </ul>
+  </section>
+
+  <!-- ===== FOUNDER VISION ===== -->
+  <section class="section alt" id="founder">
+    <p class="vol" data-i18n-key="founderVol"></p>
+    <h2 data-i18n-key="founderTitle"></h2>
+
+    <blockquote class="statement" data-i18n-key="founderQuote"></blockquote>
+
+    <div class="triad">
+      <div class="triad-card">
+        <h3 data-i18n-key="visionTitle"></h3>
+        <p data-i18n-key="visionText"></p>
+      </div>
+      <div class="triad-card">
+        <h3 data-i18n-key="missionTitle"></h3>
+        <p data-i18n-key="missionText"></p>
+      </div>
+      <div class="triad-card">
+        <h3 data-i18n-key="mottoTitle"></h3>
+        <p data-i18n-key="mottoText"></p>
+      </div>
+    </div>
+
+    <div class="mindset">
+      <p class="mindset-quote" data-i18n-key="mindsetQuote"></p>
+      <p data-i18n-key="mindsetText"></p>
+    </div>
+
+    <div class="mindset">
+      <p class="mindset-quote" data-i18n-key="mindsetQuote2"></p>
+      <p data-i18n-key="mindsetText2"></p>
+    </div>
+  </section>
+
+  <!-- ===== FOUR PILLARS ===== -->
+  <section class="section" id="values">
+    <p class="vol" data-i18n-key="valuesVol"></p>
+    <h2 data-i18n-key="valuesTitle"></h2>
+    <p class="section-lede" data-i18n-key="valuesLead"></p>
+
+    <div class="pillars">
+      <article class="pillar">
+        <span class="pillar-index">01</span>
+        <h3 data-i18n-key="pillarMissionTitle"></h3>
+        <p data-i18n-key="pillarMissionText"></p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-index">02</span>
+        <h3 data-i18n-key="pillarHostTitle"></h3>
+        <p data-i18n-key="pillarHostText"></p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-index">03</span>
+        <h3 data-i18n-key="pillarAdventureTitle"></h3>
+        <p data-i18n-key="pillarAdventureText"></p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-index">04</span>
+        <h3 data-i18n-key="pillarEntrepreneurTitle"></h3>
+        <p data-i18n-key="pillarEntrepreneurText"></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CONSTITUTION ===== -->
+  <section class="section alt" id="constitution">
+    <p class="vol" data-i18n-key="constitutionVol"></p>
+    <h2 data-i18n-key="constitutionTitle"></h2>
+    <ol class="articles">
+      <li><h3 data-i18n-key="article1Title"></h3></li>
+      <li><h3 data-i18n-key="article2Title"></h3><p data-i18n-key="article2Text"></p></li>
+      <li><h3 data-i18n-key="article3Title"></h3><p data-i18n-key="article3Text"></p></li>
+      <li><h3 data-i18n-key="article4Title"></h3><p data-i18n-key="article4Text"></p></li>
+      <li><h3 data-i18n-key="article5Title"></h3><p data-i18n-key="article5Text"></p></li>
+      <li><h3 data-i18n-key="article6Title"></h3><p data-i18n-key="article6Text"></p></li>
+      <li><h3 data-i18n-key="article7Title"></h3><p data-i18n-key="article7Text"></p></li>
+      <li><h3 data-i18n-key="article8Title"></h3><p data-i18n-key="article8Text"></p></li>
+      <li><h3 data-i18n-key="article9Title"></h3><p class="jp-quote" data-i18n-key="article9Quote"></p><p data-i18n-key="article9Text"></p></li>
+      <li><h3 data-i18n-key="article10Title"></h3><p data-i18n-key="article10Text"></p></li>
+    </ol>
+  </section>
+
+  <!-- ===== CULTURE ===== -->
+  <section class="section" id="culture">
+    <p class="vol" data-i18n-key="cultureVol"></p>
+    <h2 data-i18n-key="cultureTitle"></h2>
+    <ul class="chip-list">
+      <li data-i18n-key="valueKindness"></li><li data-i18n-key="valueRespect"></li><li data-i18n-key="valueHonesty"></li><li data-i18n-key="valuePassion"></li><li data-i18n-key="valueFamily"></li>
+      <li data-i18n-key="valueHumility"></li><li data-i18n-key="valueCreativity"></li><li data-i18n-key="valueCourage"></li><li data-i18n-key="valueResponsibility"></li>
+      <li data-i18n-key="valueCompassion"></li><li data-i18n-key="valueCuriosity"></li><li data-i18n-key="valueGratitude"></li><li data-i18n-key="valueOptimism"></li><li data-i18n-key="valueService"></li>
+    </ul>
+
+    <div class="reject-block">
+      <h3 data-i18n-key="rejectTitle"></h3>
+      <ul class="reject-list">
+        <li data-i18n-key="rejectCorruption"></li><li data-i18n-key="rejectBullying"></li><li data-i18n-key="rejectHarassment"></li><li data-i18n-key="rejectDiscrimination"></li><li data-i18n-key="rejectRacism"></li>
+        <li data-i18n-key="rejectManipulation"></li><li data-i18n-key="rejectCruelty"></li><li data-i18n-key="rejectAbuse"></li><li data-i18n-key="rejectPolitics"></li><li data-i18n-key="rejectCongress"></li>
+        <li data-i18n-key="rejectToxicCompetition"></li><li data-i18n-key="rejectFearMgmt"></li><li data-i18n-key="rejectToxicWork"></li><li data-i18n-key="rejectScam"></li><li data-i18n-key="rejectCriticism"></li><li data-i18n-key="rejectAnyCriticism"></li>
+        <li data-i18n-key="rejectUnderestimation"></li><li data-i18n-key="rejectHumiliation"></li>
+        <li data-i18n-key="rejectHumanDignity"></li><li data-i18n-key="rejectPuttingDown"></li>
+      </ul>
+      <p class="reframe" data-i18n-key="rejectReframe1"></p><br />
+      <p class="reframe" data-i18n-key="rejectReframe2"></p>
+      <blockquote class="statement small" data-i18n-key="rejectQuote"></blockquote>
+    </div>
+
+    <div class="reject-block" style="margin-top: 20px;">
+      <h3 data-i18n-key="culturePoliticsTitle"></h3>
+      <ul class="standards-list">
+        <li data-i18n-key="culturePolitics1"></li>
+        <li data-i18n-key="culturePolitics2"></li>
+        <li data-i18n-key="culturePolitics3"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== ATATAKASA AIKIDO ===== -->
+  <section class="section" id="aikido">
+    <p class="vol" data-i18n-key="aikidoVol"></p>
+    <h2 data-i18n-key="aikidoTitle"></h2>
+    <p class="section-lede" data-i18n-key="aikidoLead"></p>
+
+    <div class="triad">
+      <div class="triad-card">
+        <h3 data-i18n-key="aikidoPurposeTitle"></h3>
+        <p data-i18n-key="aikidoPurposeText"></p>
+      </div>
+      <div class="triad-card">
+        <h3 data-i18n-key="aikidoWeekendTitle"></h3>
+        <p data-i18n-key="aikidoWeekendText"></p>
+      </div>
+      <div class="triad-card">
+        <h3 data-i18n-key="aikidoPhilosophyTitle"></h3>
+        <p data-i18n-key="aikidoPhilosophyText"></p>
+      </div>
+    </div>
+
+    <div class="reject-block">
+      <h3 data-i18n-key="aikidoInclusivityTitle"></h3>
+      <p data-i18n-key="aikidoInclusivityText"></p>
+    </div>
+
+    <br />
+
+    <div class="reject-block">
+      <h3 data-i18n-key="aikidoUkemiTitle"></h3>
+      <p data-i18n-key="aikidoUkemiText"></p>
+    </div>
+
+    <p class="jp-quote" data-i18n-key="aikidoSubhead"></p>
+  </section>
+
+  <!-- ===== CREATIVE PHILOSOPHY ===== -->
+  <section class="section alt" id="philosophy">
+    <p class="vol" data-i18n-key="philosophyVol"></p>
+    <h2 data-i18n-key="philosophyTitle"></h2>
+
+    <p class="section-lede" data-i18n-key="philosophyLead1"></p>
+
+    <ul class="chip-list">
+      <li data-i18n-key="philosophyLine1"></li>
+      <li data-i18n-key="philosophyLine2"></li>
+      <li data-i18n-key="philosophyLine3"></li>
+    </ul>
+
+    <p class="section-lede" data-i18n-key="philosophyLead2"></p>
+
+    <h3 class="subhead" data-i18n-key="philosophySubhead"></h3>
+
+    <p data-i18n-key="philosophyPara1"></p>
+    <p data-i18n-key="philosophyPara2"></p>
+
+    <blockquote class="statement" data-i18n-key="philosophyQuote"></blockquote>
+
+    <p data-i18n-key="philosophyPara3"></p>
+  </section>
+
+  <!-- ===== OUR FAMILY ===== -->
+  <section class="section alt" id="family">
+    <p class="vol" data-i18n-key="familyVol"></p>
+    <h2 data-i18n-key="familyTitle"></h2>
+    <p class="section-lede" data-i18n-key="familyLead"></p>
+
+    <div class="org-chart">
+      <div class="org-chart-inner">
+        <ul class="org-tree">
+        <li>
+          <div class="org-card founder">
+            <span class="org-avatar">🐉</span>
+            <div class="org-info">
+              <span class="org-name" data-i18n-key="orgFounder"></span>
+              <span class="org-title" data-i18n-key="orgFounderTitle"></span>
+            </div>
+          </div>
+          <ul>
+            <li>
+              <div class="org-card cofounder">
+                <div class="org-info">
+                  <span class="org-name" data-i18n-key="orgCoFounder1"></span>
+                  <span class="org-title" data-i18n-key="orgCoFounder1Title"></span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP1"></span>
+                      <span class="org-title" data-i18n-key="orgVP1Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai1"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai1Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport1"></span>
+                          <span class="org-title" data-i18n-key="orgSupport1Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport2"></span>
+                          <span class="org-title" data-i18n-key="orgSupport2Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator1"></span>
+                          <span class="org-title" data-i18n-key="orgCreator1Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester1"></span>
+                          <span class="org-title" data-i18n-key="orgTester1Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP2"></span>
+                      <span class="org-title" data-i18n-key="orgVP2Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai2"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai2Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator2"></span>
+                          <span class="org-title" data-i18n-key="orgCreator2Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester2"></span>
+                          <span class="org-title" data-i18n-key="orgTester2Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="org-card cofounder">
+                <div class="org-info">
+                  <span class="org-name" data-i18n-key="orgCoFounder2"></span>
+                  <span class="org-title" data-i18n-key="orgCoFounder2Title"></span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP3"></span>
+                      <span class="org-title" data-i18n-key="orgVP3Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai3"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai3Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator3"></span>
+                          <span class="org-title" data-i18n-key="orgCreator3Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester3"></span>
+                          <span class="org-title" data-i18n-key="orgTester3Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP4"></span>
+                      <span class="org-title" data-i18n-key="orgVP4Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai4"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai4Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator4"></span>
+                          <span class="org-title" data-i18n-key="orgCreator4Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester4"></span>
+                          <span class="org-title" data-i18n-key="orgTester4Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="org-card cofounder">
+                <div class="org-info">
+                  <span class="org-name" data-i18n-key="orgCoFounder3"></span>
+                  <span class="org-title" data-i18n-key="orgCoFounder3Title"></span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP5"></span>
+                      <span class="org-title" data-i18n-key="orgVP5Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai5"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai5Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator5"></span>
+                          <span class="org-title" data-i18n-key="orgCreator5Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester5"></span>
+                          <span class="org-title" data-i18n-key="orgTester5Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP6"></span>
+                      <span class="org-title" data-i18n-key="orgVP6Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai6"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai6Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator6"></span>
+                          <span class="org-title" data-i18n-key="orgCreator6Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester6"></span>
+                          <span class="org-title" data-i18n-key="orgTester6Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="org-card cofounder">
+                <div class="org-info">
+                  <span class="org-name" data-i18n-key="orgCoFounder4"></span>
+                  <span class="org-title" data-i18n-key="orgCoFounder4Title"></span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP7"></span>
+                      <span class="org-title" data-i18n-key="orgVP7Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai7"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai7Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport3"></span>
+                          <span class="org-title" data-i18n-key="orgSupport3Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport4"></span>
+                          <span class="org-title" data-i18n-key="orgSupport4Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator7"></span>
+                          <span class="org-title" data-i18n-key="orgCreator7Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester7"></span>
+                          <span class="org-title" data-i18n-key="orgTester7Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP8"></span>
+                      <span class="org-title" data-i18n-key="orgVP8Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai8"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai8Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator8"></span>
+                          <span class="org-title" data-i18n-key="orgCreator8Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester8"></span>
+                          <span class="org-title" data-i18n-key="orgTester8Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <div class="org-card cofounder">
+                <div class="org-info">
+                  <span class="org-name" data-i18n-key="orgCoFounder5"></span>
+                  <span class="org-title" data-i18n-key="orgCoFounder5Title"></span>
+                </div>
+              </div>
+              <ul>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP9"></span>
+                      <span class="org-title" data-i18n-key="orgVP9Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai9"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai9Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport5"></span>
+                          <span class="org-title" data-i18n-key="orgSupport5Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card support">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSupport6"></span>
+                          <span class="org-title" data-i18n-key="orgSupport6Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator9"></span>
+                          <span class="org-title" data-i18n-key="orgCreator9Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester9"></span>
+                          <span class="org-title" data-i18n-key="orgTester9Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="org-card vp">
+                    <div class="org-info">
+                      <span class="org-name" data-i18n-key="orgVP10"></span>
+                      <span class="org-title" data-i18n-key="orgVP10Title"></span>
+                    </div>
+                  </div>
+                  <ul>
+                    <li>
+                      <div class="org-card senpai">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgSenpai10"></span>
+                          <span class="org-title" data-i18n-key="orgSenpai10Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card creator">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgCreator10"></span>
+                          <span class="org-title" data-i18n-key="orgCreator10Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="org-card tester">
+                        <div class="org-info">
+                          <span class="org-name" data-i18n-key="orgTester10"></span>
+                          <span class="org-title" data-i18n-key="orgTester10Title"></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      </div>
+    </div>
+
+    <div class="family-rules">
+      <div class="rule-card">
+        <h3 data-i18n-key="familyRule1Title"></h3>
+        <p data-i18n-key="familyRule1Text"></p>
+      </div>
+      <div class="rule-card">
+        <h3 data-i18n-key="familyRule2Title"></h3>
+        <p data-i18n-key="familyRule2Text"></p>
+      </div>
+      <div class="rule-card">
+        <h3 data-i18n-key="familyRule3Title"></h3>
+        <p data-i18n-key="familyRule3Text"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img src="assets/app_icon.png" alt="Four Dragons Inc. Go emblem" class="footer-icon">
+    <p data-i18n-key="footerText"></p>
+    <p class="footer-sub" data-i18n-key="footerSub"></p>
+    <p class="footer-copy">© <span id="year"></span> Four Dragons Inc. Go — All rights reserved.</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

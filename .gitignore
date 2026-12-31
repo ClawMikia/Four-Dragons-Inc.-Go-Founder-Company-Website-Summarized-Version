@@ -1,0 +1,105 @@
+# Four Dragons Inc. Go — .gitignore
+# Static company website (HTML / CSS / JS). No build step, no server required.
+
+# ============================================================
+# Operating system
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+# Editor / IDE
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.history/
+*.code-workspace
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# ============================================================
+# Dependencies (if a package manager is introduced later)
+# ============================================================
+node_modules/
+bower_components/
+pnpm/store/
+yarn/cache/
+yarn/unplugged/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bower.json
+package.json
+
+# ============================================================
+# Build output / caches
+# ============================================================
+dist/
+build/
+out/
+.scully/
+.astro/
+.parcel-cache/
+.vite/
+.esbuild/
+.turbo/
+.cache/
+.coverage/
+.nyc_output/
+coverage/
+.next/
+.nuxt/
+.vuepress/
+.svelte-kit/
+site/
+.replit
+
+# ============================================================
+# Logs / temp / misc
+# ============================================================
+*.log
+npm-debug.log*
+npm-error.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pnpm-error.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.bak
+*.orig
+*.pid
+*.seed
+*.tsbuildinfo
+*.gz
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# OS-specific (Windows)
+# ============================================================
+*.exe
+*.dll
+Thumbs.db
