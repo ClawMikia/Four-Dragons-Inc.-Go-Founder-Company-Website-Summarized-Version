@@ -16,6 +16,4 @@
 .roadmap{list-style:decimal; padding-left:1.4rem;}
 .roadmap li{margin-bottom:.75rem; color:var(--text-muted);}
 .roadmap strong{color:var(--text);}
-.contact-actions{display:flex; flex-wrap:wrap; gap:1rem; align-items:center; margin-bottom:1rem;}
-.contact-soon{margin:0; font-weight:700;}
 .privacy{font-size:.85rem; color:var(--text-muted);}

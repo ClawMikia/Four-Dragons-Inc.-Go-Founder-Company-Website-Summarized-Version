@@ -6,9 +6,8 @@ A fully responsive static company website with five navigation views (Home, Crea
 
 ## Pre-launch update
 
-The company is planned, not yet operating. `update.js` and `update.css` add the offer cards, roadmap and "Work With Us" section, and override older wording from `script.js` (EN and Japanese). Where the notes below differ, this section is current.
+The company is planned, not yet operating. `update.js` and `update.css` add the offer cards and roadmap, and override older wording from `script.js` (EN and Japanese). Where the notes below differ, this section is current.
 
-- Set `CONTACT_EMAIL` and `SOCIAL_LINKS` at the top of `update.js`. Until then the page shows "Contact details coming soon".
 - Edit the `OFFERS` list in `update.js` to add, remove or reorder offers.
 - After publishing, set `og:image` in `index.html` to the full https:// address of the image.
 

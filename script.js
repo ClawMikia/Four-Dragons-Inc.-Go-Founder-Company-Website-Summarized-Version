@@ -726,8 +726,7 @@
     founder: ['founder', 'values', 'constitution'],
     culture: ['culture', 'aikido', 'philosophy'],
     family: ['family'],
-    roadmap: ['roadmap'],
-    contact: ['contact']
+    roadmap: ['roadmap']
   };
   const pageSections = document.querySelectorAll('main > section');
   const pageLinks = document.querySelectorAll('.nav-links a');
