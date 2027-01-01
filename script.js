@@ -721,10 +721,13 @@
   /* ---------- pages: each nav link shows a group of sections ---------- */
   const PAGES = {
     hero: ['hero'],
-    creations: ['creations', 'standards'],
+    creations: ['creations'],
+    standards: ['standards'],
     founder: ['founder', 'values', 'constitution'],
     culture: ['culture', 'aikido', 'philosophy'],
-    family: ['family']
+    family: ['family'],
+    roadmap: ['roadmap'],
+    contact: ['contact']
   };
   const pageSections = document.querySelectorAll('main > section');
   const pageLinks = document.querySelectorAll('.nav-links a');

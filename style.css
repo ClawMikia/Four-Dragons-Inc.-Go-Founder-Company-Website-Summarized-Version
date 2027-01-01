@@ -777,12 +777,27 @@ html[data-nav="right"] .nav-links a{flex-direction:row-reverse; text-align:right
   .hero-emblem{width:112px; height:112px;}
 }
 
-/* Pages and a top navbar that wraps instead of cropping */
+/* Pages and a tidy top navbar */
 main > section[hidden]{display:none !important;}
-main > section{scroll-margin-top:6rem;}
+main > section{scroll-margin-top:8rem;}
+
+/* Laptop widths: logo and settings on top, menu centred underneath */
 @media (min-width:961px){
-  html[data-nav="top"] .site-nav{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 1.25rem;}
-  html[data-nav="top"] .nav-links{flex:1 1 auto; flex-wrap:wrap; overflow:visible; scroll-snap-type:none;}
-  html[data-nav="top"] .nav-links a{white-space:nowrap;}
-  html[data-nav="top"] .nav-foot{flex-wrap:wrap; margin-left:auto;}
+  html[data-nav="top"] .site-nav{grid-template-columns:auto 1fr; gap:.5rem 1rem; padding:.6rem 1.25rem;}
+  html[data-nav="top"] .nav-head{grid-column:1; grid-row:1;}
+  html[data-nav="top"] .nav-foot{grid-column:2; grid-row:1; justify-self:end; gap:.5rem;}
+  html[data-nav="top"] .nav-links{grid-column:1 / -1; grid-row:2; justify-content:center; flex-wrap:wrap; overflow:visible; scroll-snap-type:none;}
+  html[data-nav="top"] .nav-links a{white-space:nowrap; font-size:.8rem; padding:.45rem .55rem;}
+  html[data-nav="top"] .seg-btn{padding-left:.6rem; padding-right:.6rem; font-size:.74rem;}
+  html[data-nav="top"] .lang-switch-copy{white-space:nowrap;}
+}
+
+/* Desktop: menu sits between the logo and the settings, all on one line.
+   Text sizes shrink slightly on narrower screens so that it still fits. */
+@media (min-width:1320px){
+  html[data-nav="top"] .site-nav{grid-template-columns:auto minmax(0,1fr) auto; gap:.5rem; padding:.6rem 1rem;}
+  html[data-nav="top"] .nav-links{grid-column:2; grid-row:1; flex-wrap:nowrap; overflow-x:auto; justify-content:safe center; gap:.1rem;}
+  html[data-nav="top"] .nav-links a{font-size:min(.8rem,.82vw); padding:.45rem min(.55rem,.48vw);}
+  html[data-nav="top"] .nav-foot{grid-column:3; grid-row:1; flex-wrap:nowrap;}
+  html[data-nav="top"] .seg-btn{font-size:min(.74rem,.76vw); padding-left:min(.6rem,.55vw); padding-right:min(.6rem,.55vw);}
 }
